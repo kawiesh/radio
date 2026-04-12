@@ -2,7 +2,7 @@ let one= {
 //"https://drive.uber.radio/uber/bollywoodalkayagnik/icecast.audio" : "Alka Yagnik", <- no bollywood
 "https://drive.uber.radio/uber/bollywood2000s/icecast.audio" : "Bollywood 2000s",  
 //"https://funasia.streamguys1.com/live4" : "Big FM 106.2", <- request auth
-  
+"https://eu2.fastcast4u.com/proxy/fnffm00?mp=/1" : "FNF FM",
 "https://funasia.streamguys1.com/live9" : "Big Melodies",
 //"https://stream.zeno.fm/6rth3ywheg8uv" : "BollyHits", <- new link
 "https://az13.yesstreaming.net:8450/bollyhitsradio192kbps" : "BollyHits Radio",
