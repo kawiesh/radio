@@ -334,14 +334,10 @@ element.classList.add(klass);
 
 //PROXY FUNCTION
 function addProxy(oldobj,newobj){
-let proxy0= "https://cors.bitwize.com.lb/";
-let proxy1= "https://www.liveradio.es/";
-let proxy2= "https://api.codetabs.com/v1/proxy?quest=";
-let proxy3= "https://worldradio.online/proxy/?q=";	
-
+let proxy= "https://securestreams7.autopo.st/?uri=";
 for(let key in oldobj){
 if(!key.startsWith("https")){
-newobj[`${proxy3}${key}`]= `${oldobj[key]} !`;
+newobj[`${proxy}${key}`]= `${oldobj[key]} !`;
 }
 else newobj[key]= oldobj[key];
 }
