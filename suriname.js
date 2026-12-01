@@ -31,7 +31,7 @@ let sarnamie= {
 "https://rs.suricloud.com/radio/8130/radio.mp3" : "Sargam",
 "https://rs.suricloud.com/radio/8000/radio.mp3" : "Shruti",
 //"https://server-25.stream-server.nl:8348/stream" : "Sitara FM",
-"https://server6.radio-streams.net:18048/stream" : "Sitara FM",
+"https://server6.radio-streams.net/proxy/anoep/stream" : "Sitara FM",
 "https://stream.zeno.fm/d9wgghcwzv8uv" : "Srinagar",
 //"https://stream.sfmstreaming.nl/sunrisefm" : "Sunrise FM",
 "http://stream.sunrisefm.nl:9600/;" : "Sunrise FM",
@@ -105,11 +105,11 @@ let sranang= {
 let javanese= {
 "https://caster05.streampakket.com/proxy/8189/stream": "Bangsa Jawa",
 "https://stream.zeno.fm/w6hh0rqqwy8uv": "DjRegi",
-"https://worldstreaminglive.com/proxy/grdsur/stream": "Garuda",
-"http://server.jvhost.net:8010/stream" : "Kabar Katresnan",
-"http://procyon.shoutca.st:8302/stream" : "Pertjajah",
+"https://a3.asurahosting.com/listen/radio_garuda_suriname/radio.mp3": "Garuda",
+"http://server.jvhost.net:8010/stream" : "Kabar Katresnan [OFFLINE]",
+"https://pl2024.radioca.st/;" : "Pertjajah",
 //"http://176.9.86.211:8153/stream": " Pertjajah",
-"http://94.23.148.11:8214/stream/1/": "Siaran Jawa",
+"https://srp1.beheerstream.nl:8042/stream": "Siaran Jawa",
 "https://s5.radio.co/s1735f3c1d/listen": "Surja Vibes",
 "https://stream.zeno.fm/u3abxhenhf9uv": "Tamanredjo Talents"
 };
@@ -118,7 +118,7 @@ let javanese= {
 let religious= {
 "https://stream.zeno.fm/kadt188ugy8uv" : "Afonsoewa ✝",
 "https://s5.citrus3.com:8148/stream" : "Bhajan Radio ॐ",
-"https://stream.zeno.fm/lcida9v81nmvv" : "Bhakti Sagar ॐ",
+"https://stream.zeno.fm/syu0rdutvxhvv" : "Bhakti Sagar ॐ",
 "https://ibadat.out.airtime.pro/ibadat_a" : "Devi Maa Radio ॐ",
 "https://stream.zeno.fm/6nt6k3e2x68uv" : "Immanu&euml;l ✝",
 "https://stream-52.zeno.fm/f9h69cgbu68uv" : "Love Islam Radio ☪",
@@ -134,16 +134,24 @@ let religious= {
 };
 
 
+let english= {
+"https://ec5.yesstreaming.net:3425/stream" : "Eagle 00s",
+"https://media-ssl.musicradio.com/Heart00s" : "Heart 000s",
+"http://s8.yesstreaming.net:7106/stream" : "LIT 102.3FM TTO",
+"https://secureonair.krone.at/kronehit02.mp3" : "KroneHit",
+"https://2000er.stream.laut.fm/2000er" : "Laut FM 2000s",
+"http://uk7.internet-radio.com:8040/stream" : "Merge 104.8"
+};
+
+
 let other= {
 "https://d1x0scdnoh33b7.cloudfront.net/olonradio/7fb21f1b/master.m3u8" : "Caribbean FM",
 "https://stream.zeno.fm/uxv2t75ub0hvv" : "Chuckie 597",
-//"https://stream.zeno.fm/ydpvx8wnsuhvv" : "Fosten Radio",
+"https://stream.zeno.fm/ydpvx8wnsuhvv" : "Fosten Radio",
 "https://stream.zeno.fm/93mh70awpuhvv" : "Golden Oldies",
-"https://2000er.stream.laut.fm/2000er" : "Laut FM 2000s",
 "https://surilive.com:8050/stream/1/" : "LPM Portugese",
-"https://nlpo.stream.vip/saltoraz/mp3-192/nlpo/play.m3u8" : "Razo"
+"https://s42.myradiostream.com/:33512/listen.mp3" : "Razo"
 };
-
 /*
 if(location.protocol=="https:"){
 delete general["http://stanvasteradio.gkstreamen.nl:8120/;"];
@@ -152,7 +160,7 @@ general["https://securestreams7.autopo.st/?uri=http://stanvasteradio.gkstreamen.
 */
 
 //Main list
-let list= [sarnamie,general,sranang,javanese,religious,other];
+let list= [sarnamie,general,sranang,javanese,religious,english];
 
 //BlockList
 let ibl= {
@@ -161,7 +169,7 @@ let ibl= {
 "sranang" : [],
 "javanese" : [],
 "religious" : [],
-"other" : []
+"english" : []
 };
 
 
